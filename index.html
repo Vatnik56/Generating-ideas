@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Генератор идей | Случайные подсказки для стартапов, названий и хобби</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><i class="fas fa-lightbulb"></i> Генератор идей</h1>
+            <p class="tagline">Случайные подсказки для стартапов, названий проектов и хобби по категориям. Нажмите "Сгенерировать идею" для вдохновения!</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="main-content">
+            <div class="idea-display">
+                <div class="idea-text" id="ideaText">Нажмите кнопку "Сгенерировать идею" чтобы получить первую подсказку!</div>
+                <div class="category-buttons">
+                    <button class="category-btn active" data-category="all">Все категории</button>
+                    <button class="category-btn" data-category="startup">Стартапы</button>
+                    <button class="category-btn" data-category="name">Названия</button>
+                    <button class="category-btn" data-category="hobby">Хобби</button>
+                </div>
+            </div>
+
+            <div class="controls">
+                <button class="btn btn-primary" id="generateBtn">
+                    <i class="fas fa-magic"></i> Сгенерировать идею
+                </button>
+                <button class="btn btn-secondary" id="clearHistoryBtn">
+                    <i class="fas fa-trash-alt"></i> Очистить историю
+                </button>
+                <button class="btn btn-secondary" id="favoritesBtn">
+                    <i class="fas fa-heart"></i> Избранные
+                </button>
+            </div>
+
+            <div class="categories">
+                <div class="category-card">
+                    <h2><i class="fas fa-rocket category-icon"></i> Стартапы</h2>
+                    <p>Идеи для технологических проектов, бизнес-моделей и инновационных решений. Получите вдохновение для вашего следующего проекта!</p>
+                    <button class="category-btn small-btn" data-category="startup" style="margin-top: 15px;">Сгенерировать стартап</button>
+                </div>
+                <div class="category-card">
+                    <h2><i class="fas fa-signature category-icon"></i> Названия</h2>
+                    <p>Креативные названия для проектов, компаний, приложений и продуктов. Уникальные и запоминающиеся варианты.</p>
+                    <button class="category-btn small-btn" data-category="name" style="margin-top: 15px;">Сгенерировать название</button>
+                </div>
+                <div class="category-card">
+                    <h2><i class="fas fa-paint-brush category-icon"></i> Хобби</h2>
+                    <p>Идеи для увлечений, творческих занятий и личных проектов. Найдите новое хобби для саморазвития и отдыха.</p>
+                    <button class="category-btn small-btn" data-category="hobby" style="margin-top: 15px;">Сгенерировать хобби</button>
+                </div>
+            </div>
+
+            <div class="history">
+                <h3><i class="fas fa-history"></i> История идей</h3>
+                <ul class="history-list" id="historyList">
+                    <!-- История будет добавляться сюда -->
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>Генератор идей &copy; 2025 | Случайные подсказки для вашего вдохновения</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
